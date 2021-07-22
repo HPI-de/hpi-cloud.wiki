@@ -9,5 +9,4 @@ Our running server instance is reachable from within the HPI-internal network (o
 | 50065 | HPI Cloud Food v1test            | [Api](https://github.com/HPI-de/hpi-cloud-apis/tree/dev/hpi/cloud/food/v1test)           |
 | 50066 | HPI Cloud Crash Reporting v1test | [Api](https://github.com/HPI-de/hpi-cloud-apis/tree/dev/hpi/cloud/crashreporting/v1test) |
 |  8080 | HPI Cloud Asset v1test           | _WIP_
-|
 | 50067 | Matomo (Analytics) _WIP_         |   |
